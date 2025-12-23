@@ -1,0 +1,7 @@
+{
+  "name": "Intelia - Industrial Engineering Tutor",
+  "description": "A Siri-like voice assistant specialized in Industrial Engineering processes, utilizing Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
